@@ -1,14 +1,14 @@
-import { IInputManager } from "../../common/IInputManager";
-import { IWindowManager } from "./IWindowManager";
+import { IInputManager } from "../../common/lib/IInputManager";
+import { Window } from "./lib/IWindowManager";
 
 /**
  * OS-agnostic service for handling the user's inputs.
  */
 export abstract class AbstractAppInputManager implements IInputManager {
 
-    private readonly windows: IWindowManager;
+    private readonly window: Window;
 
-    public constructor(windows: IWindowManager) {
-        this.windows = windows;
+    public constructor(window: Window) {
+        this.window = window;
     }
 }

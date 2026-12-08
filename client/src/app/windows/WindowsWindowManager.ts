@@ -1,4 +1,4 @@
-import { IWindowManager, Window } from "../common/IWindowManager";
+import { IWindowManager, Window } from "../common/lib/IWindowManager";
 
 export class WindowsWindowManager implements IWindowManager {
     open(): Window {

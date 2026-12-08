@@ -8,7 +8,7 @@ export interface IWindowManager {
      * @returns The newly opened window
      */
     open(): Window;
-
+    
     /**
      * Closes a window
      * @param window The window to close
@@ -17,8 +17,20 @@ export interface IWindowManager {
 }
 
 /**
- * OS-agnostic data type representing a "window".
+ * Data type representing a "window".
  */
 export class Window {
+
+    public readonly manager: IWindowManager;
+
+    public constructor(manager: IWindowManager) {
+        this.manager = manager;
+    }
     
+    /**
+     * Closes the window
+     */
+    public close(): void {
+        this.manager.close(this);
+    }
 }

@@ -1,4 +1,4 @@
-import { IInputManager } from "../common/IInputManager";
+import { IInputManager } from "../common/lib/IInputManager";
 
 /**
  * The web implementation of {@link IInputManager}.

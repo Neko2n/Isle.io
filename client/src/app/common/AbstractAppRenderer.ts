@@ -1,26 +1,19 @@
-import { IGameRenderer } from "../../common/IGameRenderer";
-import { IWindowManager } from "./IWindowManager";
+import { IRenderer } from "../../common/lib/IRenderer";
+import { Window } from "./lib/IWindowManager";
 
 /**
  * OS-agnostic service for rendering the game.
  */
-export abstract class AbstractAppRenderer implements IGameRenderer {
+export abstract class AbstractAppRenderer implements IRenderer {
 
-    private readonly windows: IWindowManager;
+    private readonly window: Window;
 
-    public constructor(windows: IWindowManager) {
-        this.windows = windows;
-    }
-
-    get width(): number {
-        throw new Error("Method not implemented.");
-    }
-
-    get height(): number {
-        throw new Error("Method not implemented.");
+    public constructor(window: Window) {
+        this.window = window;
     }
     
-    draw(x: number, y: number, color: number): void {
+    flush(): void {
+        // TODO draw to the window
         throw new Error("Method not implemented.");
     }
 }
