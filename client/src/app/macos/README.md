@@ -1,0 +1,1 @@
+Put an AppIcon.icns file in this directory to define the app icon.

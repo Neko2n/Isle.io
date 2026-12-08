@@ -1,0 +1,24 @@
+{
+  "name": "isleio-client",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run build:web && npm run build:app",
+    "build:web": "node scripts/build-web.mjs",
+    "build:app": "npm run build:app:windows && npm run build:app:macos && npm run build:app:linux",
+    "build:app:windows": "node scripts/build-app-windows.mjs",
+    "build:app:macos": "node scripts/build-app-macos.mjs",
+    "build:app:linux": "node scripts/build-app-linux.mjs"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
